@@ -24,7 +24,7 @@ print('------Deep-----')
 l5 = [10, 20, 30, [40, 50]]
 print(f"L5: {l5}")
 # (cp.deepcopy() this ) creates a new container object and recursively copies all nested ele as well
-# Deep copy is defined by using a method called deepcopy from Copy module
+# Deep copy is defined by using a method called deepcopy from Copy module (mandatory)
 l6 = cp.deepcopy(l5)
 print(f'L6: {l6}')
 l5.append(60)  # changes in one don't affect the other
